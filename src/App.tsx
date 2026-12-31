@@ -4,6 +4,7 @@ import { Catalog } from './components/Catalog';
 import { About } from './components/About';
 import { Gallery } from './components/Gallery';
 import { ContactFooter } from './components/ContactFooter';
+import { ChatBot } from './components/ChatBot';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
 
 export default function App() {
@@ -17,6 +18,7 @@ export default function App() {
         <Gallery />
         <ContactFooter />
       </main>
+      <ChatBot />
       <FloatingWhatsApp />
     </div>
   );
