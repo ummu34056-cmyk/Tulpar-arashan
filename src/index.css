@@ -1,0 +1,164 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #090908;
+  --color-noir: #100f0d;
+  --color-charcoal: #161411;
+  --color-charcoal-light: #1e1b17;
+  --color-gold: #c9a24a;
+  --color-gold-bright: #dfc073;
+  --color-gold-deep: #9c7a2f;
+  --color-ivory: #f8f5ee;
+  --color-champagne: #b9b1a1;
+  --color-ash: #827b6f;
+
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-obsidian);
+    color: var(--color-ivory);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--color-obsidian);
+    color: var(--color-ivory);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  ::selection {
+    background-color: rgba(201, 162, 74, 0.3);
+    color: #f8f5ee;
+  }
+
+  :focus-visible {
+    outline: 1.5px solid #c9a24a;
+    outline-offset: 3px;
+  }
+}
+
+/* Smooth luxury motion */
+@keyframes tulparFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes tulparFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes tulparScaleIn {
+  from {
+    opacity: 0;
+    transform: scale(1.04);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-tulpar-fade-up {
+  animation: tulparFadeUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-tulpar-fade-in {
+  animation: tulparFadeIn 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-tulpar-hero-img {
+  animation: tulparScaleIn 1.4s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.reveal-section {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-tulpar-fade-up,
+  .animate-tulpar-fade-in,
+  .animate-tulpar-hero-img {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+  .reveal-section {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
+
+/* Custom subtle dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090908;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2b2720;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c9a24a;
+}
+
+/* Delicate Kyrgyz geometric border hairlines */
+.ornament-hairline {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(201, 162, 74, 0.45) 50%,
+    transparent 100%
+  );
+  height: 1px;
+}
+
+.ornament-hairline-left {
+  background: linear-gradient(
+    90deg,
+    rgba(201, 162, 74, 0.55) 0%,
+    rgba(201, 162, 74, 0.08) 100%
+  );
+  height: 1px;
+}

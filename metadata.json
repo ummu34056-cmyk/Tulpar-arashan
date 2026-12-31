@@ -1,0 +1,6 @@
+{
+  "name": "ТУЛПАР АРАШАН — БИШКЕК",
+  "description": "Кыргызстандагы Польшадан келген таза кандуу, келбеттүү жылкыларды сатуу жана той-топурларга сунуштоо чарбасы.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
